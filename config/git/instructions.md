@@ -20,10 +20,7 @@
   remote-tracking refs are current without verification. Inspect divergence before
   integration; do not blindly pull, merge, or rebase. Resolve only conflicts whose
   intended result is clear and preserve unrelated edits.
-- Before committing, check the effective author and committer identity, including
-  email, against the project's expected personal or work context. Commit identity
-  is separate from GitHub authentication. If mismatched or unknown when it matters,
-  ask rather than guess. Do not change global identity or credentials automatically.
+- Do not change global Git identity or credentials automatically.
 - Create commits when authorized by the task or project workflow. Stage only
   reviewed task changes, inspect the staged diff, run relevant checks, and use small
   coherent commits with concise English messages following project conventions.
